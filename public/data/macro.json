@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T04:53:35.830Z",
+  "fetchedAt": "2026-12-01T09:38:21.973Z",
   "items": [
     {
       "symbol": "^TNX",
@@ -14,18 +14,18 @@
       "symbol": "^VIX",
       "name": "Volatility Index",
       "explain": "Market fear gauge. <15 = calm. 15-25 = normal. >30 = fear.",
-      "value": 21.96,
-      "dayChange": -7.77,
-      "monthChange": 13.08,
-      "dailyVol": 11.48
+      "value": 21.32,
+      "dayChange": -2.91,
+      "monthChange": 0.8,
+      "dailyVol": 11.44
     },
     {
       "symbol": "DX-Y.NYB",
       "name": "Dollar Index",
       "explain": "Strong dollar hurts US multinationals' overseas revenue.",
-      "value": 104.37,
-      "dayChange": -0.02,
-      "monthChange": 2.44,
+      "value": 104.2,
+      "dayChange": -0.18,
+      "monthChange": 2.28,
       "dailyVol": 0.31
     },
     {
