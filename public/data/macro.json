@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T22:07:22.468Z",
+  "fetchedAt": "2026-12-05T02:42:50.475Z",
   "items": [
     {
       "symbol": "^TNX",
@@ -23,9 +23,9 @@
       "symbol": "DX-Y.NYB",
       "name": "Dollar Index",
       "explain": "Strong dollar hurts US multinationals' overseas revenue.",
-      "value": 104.95,
-      "dayChange": -0.09,
-      "monthChange": 3.39,
+      "value": 104.94,
+      "dayChange": -0.1,
+      "monthChange": 3.38,
       "dailyVol": 0.3
     },
     {
