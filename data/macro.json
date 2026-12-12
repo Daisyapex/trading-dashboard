@@ -1,0 +1,430 @@
+{
+  "fetchedAt": "2026-12-12T10:50:06.476Z",
+  "items": [
+    {
+      "symbol": "^TNX",
+      "name": "10Y Treasury Yield",
+      "explain": "When this rises, growth stocks usually fall. >4.5% is restrictive.",
+      "value": 4.88,
+      "dayChange": -1.01,
+      "monthChange": -2.4,
+      "dailyVol": 1.15
+    },
+    {
+      "symbol": "^VIX",
+      "name": "Volatility Index",
+      "explain": "Market fear gauge. <15 = calm. 15-25 = normal. >30 = fear.",
+      "value": 23.25,
+      "dayChange": -11.36,
+      "monthChange": 24.33,
+      "dailyVol": 12.03
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "name": "Dollar Index",
+      "explain": "Strong dollar hurts US multinationals' overseas revenue.",
+      "value": 105.51,
+      "dayChange": -0.15,
+      "monthChange": 2.53,
+      "dailyVol": 0.32
+    },
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF",
+      "explain": "Overall US market direction.",
+      "value": 705.29,
+      "dayChange": 0.25,
+      "monthChange": -7.18,
+      "dailyVol": 1.3,
+      "category": "Broad market",
+      "vol_label": "S&P 500"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "NASDAQ-100 ETF",
+      "explain": "Tech-heavy index. Growth stock proxy.",
+      "value": 640.57,
+      "dayChange": 1.26,
+      "monthChange": -7.21,
+      "dailyVol": 2.03,
+      "category": "Mega tech",
+      "vol_label": "Nasdaq-100"
+    },
+    {
+      "symbol": "SOXX",
+      "name": "Semiconductor ETF",
+      "explain": "Sector context — moves NVDA, AMD, TSM, etc together.",
+      "value": 133.75,
+      "dayChange": 3.89,
+      "monthChange": -13.93,
+      "dailyVol": 4.34,
+      "category": "Semis",
+      "vol_label": "Semis (SOXX)"
+    },
+    {
+      "symbol": "TLT",
+      "name": "20Y Treasury ETF",
+      "explain": "Bond proxy. Negative correlation with growth stocks.",
+      "value": 81.78,
+      "dayChange": 0.28,
+      "monthChange": 1.06,
+      "dailyVol": 0.74,
+      "category": "Bonds",
+      "vol_label": "Bonds (TLT)"
+    }
+  ],
+  "benchmarks": [
+    {
+      "symbol": "SPY",
+      "name": "S&P 500 ETF",
+      "explain": "Overall US market direction.",
+      "value": 705.29,
+      "dayChange": 0.25,
+      "monthChange": -7.18,
+      "dailyVol": 1.3,
+      "category": "Broad market",
+      "vol_label": "S&P 500"
+    },
+    {
+      "symbol": "QQQ",
+      "name": "NASDAQ-100 ETF",
+      "explain": "Tech-heavy index. Growth stock proxy.",
+      "value": 640.57,
+      "dayChange": 1.26,
+      "monthChange": -7.21,
+      "dailyVol": 2.03,
+      "category": "Mega tech",
+      "vol_label": "Nasdaq-100"
+    },
+    {
+      "symbol": "SOXX",
+      "name": "Semiconductor ETF",
+      "explain": "Sector context — moves NVDA, AMD, TSM, etc together.",
+      "value": 133.75,
+      "dayChange": 3.89,
+      "monthChange": -13.93,
+      "dailyVol": 4.34,
+      "category": "Semis",
+      "vol_label": "Semis (SOXX)"
+    },
+    {
+      "symbol": "TLT",
+      "name": "20Y Treasury ETF",
+      "explain": "Bond proxy. Negative correlation with growth stocks.",
+      "value": 81.78,
+      "dayChange": 0.28,
+      "monthChange": 1.06,
+      "dailyVol": 0.74,
+      "category": "Bonds",
+      "vol_label": "Bonds (TLT)"
+    },
+    {
+      "symbol": "SMH",
+      "name": "Semi Logic ETF",
+      "value": 427.03,
+      "dayChange": 3.27,
+      "monthChange": -15.77,
+      "dailyVol": 3.97,
+      "category": "Semi Logic",
+      "vol_label": "Semi Logic (SMH)"
+    },
+    {
+      "symbol": "HBM",
+      "name": "Memory Tech ETF",
+      "value": 18.69,
+      "dayChange": 1.58,
+      "monthChange": -14.81,
+      "dailyVol": 3.92,
+      "category": "Memory/DRAM",
+      "vol_label": "Memory (HBM)"
+    },
+    {
+      "symbol": "IGV",
+      "name": "Software ETF",
+      "value": 97.09,
+      "dayChange": -0.65,
+      "monthChange": -5.03,
+      "dailyVol": 1.98,
+      "category": "Software",
+      "vol_label": "Software (IGV)"
+    },
+    {
+      "symbol": "CIBR",
+      "name": "Cybersecurity ETF",
+      "value": 106.08,
+      "dayChange": -0.12,
+      "monthChange": 10.21,
+      "dailyVol": 2.6,
+      "category": "Cybersecurity",
+      "vol_label": "Cyber (CIBR)"
+    },
+    {
+      "symbol": "ARTY",
+      "name": "AI & Big Data ETF",
+      "value": 58.73,
+      "dayChange": 0.67,
+      "monthChange": -13.53,
+      "dailyVol": 3.64,
+      "category": "AI Infra",
+      "vol_label": "AI Infra (ARTY)"
+    },
+    {
+      "symbol": "XLK",
+      "name": "Technology Sector",
+      "value": 156.07,
+      "dayChange": 1.21,
+      "monthChange": -10.49,
+      "dailyVol": 2.57,
+      "category": "Broad Tech",
+      "vol_label": "Tech (XLK)"
+    },
+    {
+      "symbol": "OEF",
+      "name": "S&P 100 Mega Cap",
+      "value": 344.42,
+      "dayChange": 0.42,
+      "monthChange": -7.96,
+      "dailyVol": 1.42,
+      "category": "Mega Cap",
+      "vol_label": "Mega Cap (OEF)"
+    },
+    {
+      "symbol": "MDY",
+      "name": "Mid-Cap ETF",
+      "value": 645.45,
+      "dayChange": 0.09,
+      "monthChange": -5.31,
+      "dailyVol": 1.2,
+      "category": "Mid Cap",
+      "vol_label": "Mid Cap (MDY)"
+    },
+    {
+      "symbol": "IWM",
+      "name": "Russell 2000",
+      "value": 263.25,
+      "dayChange": -0.33,
+      "monthChange": -7.01,
+      "dailyVol": 1.35,
+      "category": "Small Cap",
+      "vol_label": "Small Cap (IWM)"
+    },
+    {
+      "symbol": "BITQ",
+      "name": "Crypto Industry",
+      "value": 13.8,
+      "dayChange": -3.77,
+      "monthChange": -28.12,
+      "dailyVol": 3.98,
+      "category": "Crypto Equity",
+      "vol_label": "Crypto Cos (BITQ)"
+    },
+    {
+      "symbol": "IBIT",
+      "name": "iShares Bitcoin",
+      "value": 26.28,
+      "dayChange": -1.76,
+      "monthChange": -37.78,
+      "dailyVol": 3.16,
+      "category": "Bitcoin",
+      "vol_label": "Bitcoin (IBIT)"
+    },
+    {
+      "symbol": "XLV",
+      "name": "Healthcare Sector",
+      "value": 179.46,
+      "dayChange": -0.1,
+      "monthChange": -5.02,
+      "dailyVol": 1.21,
+      "category": "Healthcare",
+      "vol_label": "Healthcare (XLV)"
+    },
+    {
+      "symbol": "XLF",
+      "name": "Financial Sector",
+      "value": 54.31,
+      "dayChange": -0.66,
+      "monthChange": -7.37,
+      "dailyVol": 1.13,
+      "category": "Financials",
+      "vol_label": "Financials (XLF)"
+    },
+    {
+      "symbol": "XLE",
+      "name": "Energy Sector",
+      "value": 58.82,
+      "dayChange": -4.81,
+      "monthChange": -7.18,
+      "dailyVol": 1.69,
+      "category": "Energy",
+      "vol_label": "Energy (XLE)"
+    },
+    {
+      "symbol": "XLY",
+      "name": "Consumer Disc.",
+      "value": 115.27,
+      "dayChange": 0.8,
+      "monthChange": -4.73,
+      "dailyVol": 1.44,
+      "category": "Consumer Disc",
+      "vol_label": "Cons Disc (XLY)"
+    },
+    {
+      "symbol": "XLP",
+      "name": "Consumer Staples",
+      "value": 89.28,
+      "dayChange": -0.7,
+      "monthChange": -2.37,
+      "dailyVol": 1.14,
+      "category": "Consumer Stpl",
+      "vol_label": "Cons Stpl (XLP)"
+    },
+    {
+      "symbol": "GLD",
+      "name": "Gold ETF",
+      "value": 340.79,
+      "dayChange": 0.78,
+      "monthChange": -6.68,
+      "dailyVol": 1.68,
+      "category": "Gold",
+      "vol_label": "Gold (GLD)",
+      "dalio": "Crisis hedge, inflation, currency debasement"
+    },
+    {
+      "symbol": "DBC",
+      "name": "Commodities ETF",
+      "value": 28.73,
+      "dayChange": -1.98,
+      "monthChange": -6.84,
+      "dailyVol": 1.13,
+      "category": "Commodities",
+      "vol_label": "Commodities (DBC)",
+      "dalio": "Inflation hedge"
+    },
+    {
+      "symbol": "VEA",
+      "name": "Developed Markets ex-US",
+      "value": 65.89,
+      "dayChange": 0.05,
+      "monthChange": -5.76,
+      "dailyVol": 1.23,
+      "category": "Intl Developed",
+      "vol_label": "Intl Dev (VEA)",
+      "dalio": "Geographic diversification"
+    },
+    {
+      "symbol": "VWO",
+      "name": "Emerging Markets",
+      "value": 53.07,
+      "dayChange": 0.7,
+      "monthChange": -7.25,
+      "dailyVol": 1.52,
+      "category": "Emerging Markets",
+      "vol_label": "Emerging (VWO)",
+      "dalio": "Different macro cycle"
+    },
+    {
+      "symbol": "IEF",
+      "name": "7-10Y Treasury",
+      "value": 91.73,
+      "dayChange": 0.23,
+      "monthChange": 0.87,
+      "dailyVol": 0.42,
+      "category": "Intermediate Bonds",
+      "vol_label": "7-10Y Treas (IEF)",
+      "dalio": "All Weather stability sleeve"
+    },
+    {
+      "symbol": "VNQ",
+      "name": "Real Estate",
+      "value": 94.86,
+      "dayChange": 0.46,
+      "monthChange": -2.23,
+      "dailyVol": 1.03,
+      "category": "Real Estate",
+      "vol_label": "REITs (VNQ)",
+      "dalio": "Inflation hedge, different cycle"
+    },
+    {
+      "symbol": "BIL",
+      "name": "1-3 Month T-Bills",
+      "value": 91.51,
+      "dayChange": 0.03,
+      "monthChange": 0.01,
+      "dailyVol": 0.07,
+      "category": "Cash",
+      "vol_label": "T-Bills (BIL)",
+      "dalio": "Dry powder, capital preservation"
+    },
+    {
+      "symbol": "TIP",
+      "name": "TIPS Inflation-Protected",
+      "value": 104.9,
+      "dayChange": -0.05,
+      "monthChange": -0.34,
+      "dailyVol": 0.32,
+      "category": "TIPS",
+      "vol_label": "TIPS (TIP)",
+      "dalio": "Inflation protection"
+    },
+    {
+      "symbol": "EWJ",
+      "name": "Japan",
+      "value": 87.23,
+      "dayChange": 0.14,
+      "monthChange": -5.31,
+      "dailyVol": 1.56,
+      "category": "Japan",
+      "vol_label": "Japan (EWJ)"
+    },
+    {
+      "symbol": "VGK",
+      "name": "Europe",
+      "value": 84.14,
+      "dayChange": -0.04,
+      "monthChange": -5.95,
+      "dailyVol": 1.11,
+      "category": "Europe",
+      "vol_label": "Europe (VGK)"
+    },
+    {
+      "symbol": "INDA",
+      "name": "India",
+      "value": 53.31,
+      "dayChange": 1.64,
+      "monthChange": 3.33,
+      "dailyVol": 0.99,
+      "category": "India",
+      "vol_label": "India (INDA)"
+    },
+    {
+      "symbol": "FXI",
+      "name": "China Large Cap",
+      "value": 31.46,
+      "dayChange": 1.81,
+      "monthChange": -7.25,
+      "dailyVol": 1.19,
+      "category": "China",
+      "vol_label": "China (FXI)"
+    },
+    {
+      "symbol": "VYM",
+      "name": "US Dividend Stocks",
+      "value": 156.12,
+      "dayChange": -0.33,
+      "monthChange": -5.38,
+      "dailyVol": 0.92,
+      "category": "Dividend Value",
+      "vol_label": "Dividend (VYM)"
+    },
+    {
+      "symbol": "AVUV",
+      "name": "Small Cap Value",
+      "value": 112.23,
+      "dayChange": -1.15,
+      "monthChange": -8.7,
+      "dailyVol": 1.05,
+      "category": "Small Cap Value",
+      "vol_label": "SC Value (AVUV)"
+    }
+  ]
+}
